@@ -4,7 +4,7 @@
 
 随波逐流一把梭了
 
-![image-20260716203647528](C:/Users/Okami/Desktop/markdown/image/BUUCTF/image-20260716203647528.png)
+![image-20260716203647528](./picture/image-20260716203647528.png)
 
 得到flag
 
